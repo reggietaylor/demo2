@@ -1,2 +1,2 @@
 # demo2
-Demo site
+Demo site 2
